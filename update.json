@@ -1,11 +1,10 @@
 {
-  "version": "1.0.15",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.15/APEX-AI-MEDIA-Team-v1.0.15.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.15/APEX-AI-MEDIA-Admin-v1.0.15.exe",
+  "version": "1.0.16",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.16/APEX-AI-MEDIA-Team-v1.0.16.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.16/APEX-AI-MEDIA-Admin-v1.0.16.exe",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Ink Stickman timecode rule — MIN 3s / MAX 7s per image (was the global 5–8s rule), never change mid-sentence, two short sentences merge into one image when together under 5s, and a short window that cannot merge forward now merges backward — so short windows are gone",
-    "Step-by-step flow — Audio to Image Prompts no longer jumps away after Generate: the results page stays put, and Bulk Images / Make Video open only when you click Next (auto-advance removed)"
+    "3–7s split rule for Ink Stickman, Simple History and Psychology 2D White Stickman — break at the first dot or comma after 3s (or after 5s if none by then), or at 7s on he / she / and; both halves must be complete sentences of 3s or more, otherwise the window stays whole and flagged; long windows over 7s are flagged, merges never cross 7s, and a short window that cannot merge forward now merges backward — all other styles keep the global 5–8s rule"
   ],
-  "note": "v1.0.15 (Round 44): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.15 and attach APEX-AI-MEDIA-Team-v1.0.15.exe and APEX-AI-MEDIA-Admin-v1.0.15.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.16 (Round 45): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.16 and attach APEX-AI-MEDIA-Team-v1.0.16.exe and APEX-AI-MEDIA-Admin-v1.0.16.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
