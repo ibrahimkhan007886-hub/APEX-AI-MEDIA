@@ -1,12 +1,11 @@
 {
-  "version": "1.0.14",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.14/APEX-AI-MEDIA-Team-v1.0.14.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.14/APEX-AI-MEDIA-Admin-v1.0.14.exe",
+  "version": "1.0.15",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.15/APEX-AI-MEDIA-Team-v1.0.15.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.15/APEX-AI-MEDIA-Admin-v1.0.15.exe",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Audio fixed — audio uploaded from Audio to Image Prompts now reaches the Make Video editor (A1 lane) and plays, instead of going missing",
-    "Overlay fixed — reaction videos now arrive full-size (Box) instead of cut into a circle; Circle, Box, Frame and 1:1 Square can still be picked manually",
-    "New style #20 — Ink Stickman Cartoon: flat 2D cartoon stickman scenes (white round-headed figures, bright colors, full scenes) — works on all topics, from history to finance to health"
+    "Ink Stickman timecode rule — MIN 3s / MAX 7s per image (was the global 5–8s rule), never change mid-sentence, two short sentences merge into one image when together under 5s, and a short window that cannot merge forward now merges backward — so short windows are gone",
+    "Step-by-step flow — Audio to Image Prompts no longer jumps away after Generate: the results page stays put, and Bulk Images / Make Video open only when you click Next (auto-advance removed)"
   ],
-  "note": "v1.0.14 (Round 43): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.14 and attach APEX-AI-MEDIA-Team-v1.0.14.exe and APEX-AI-MEDIA-Admin-v1.0.14.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.15 (Round 44): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.15 and attach APEX-AI-MEDIA-Team-v1.0.15.exe and APEX-AI-MEDIA-Admin-v1.0.15.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
