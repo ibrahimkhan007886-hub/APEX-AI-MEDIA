@@ -1,1 +1,12 @@
-{"changes": ["Style Match fixed \u2014 after picking a style in Step 3, the Character Match and Style Match panels now stay visible with the right style, and the same panels now show in Audio to Image Prompts too", "Next buttons added \u2014 Audio to Image Prompts now has 'Next: Bulk Images', and Bulk Images has 'Next: Make Video' which opens the editor directly in one click", "Home fixed \u2014 6 tools now sit in 2 boxes of 3 with no empty space, and each step opens the next one by itself: audio ready opens Image Prompts, prompts ready opens Bulk Images, and all images placed opens the editor"], "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.13/APEX-AI-MEDIA-Team-v1.0.13.exe", "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.13/APEX-AI-MEDIA-Admin-v1.0.13.exe", "note": "v1.0.13 (Round 42): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.13 and attach APEX-AI-MEDIA-Team-v1.0.13.exe and APEX-AI-MEDIA-Admin-v1.0.13.exe \u2014 downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail.", "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json", "version": "1.0.13"}
+{
+  "version": "1.0.14",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.14/APEX-AI-MEDIA-Team-v1.0.14.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.14/APEX-AI-MEDIA-Admin-v1.0.14.exe",
+  "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
+  "changes": [
+    "Audio fixed — audio uploaded from Audio to Image Prompts now reaches the Make Video editor (A1 lane) and plays, instead of going missing",
+    "Overlay fixed — reaction videos now arrive full-size (Box) instead of cut into a circle; Circle, Box, Frame and 1:1 Square can still be picked manually",
+    "New style #20 — Ink Stickman Cartoon: flat 2D cartoon stickman scenes (white round-headed figures, bright colors, full scenes) — works on all topics, from history to finance to health"
+  ],
+  "note": "v1.0.14 (Round 43): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.14 and attach APEX-AI-MEDIA-Team-v1.0.14.exe and APEX-AI-MEDIA-Admin-v1.0.14.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+}
