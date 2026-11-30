@@ -1,12 +1,13 @@
 {
-  "version": "1.0.19",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.19/APEX-AI-MEDIA-Team-v1.0.19.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.19/APEX-AI-MEDIA-Admin-v1.0.19.exe",
+  "version": "1.0.20",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.20/APEX-AI-MEDIA-Team-v1.0.20.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.20/APEX-AI-MEDIA-Admin-v1.0.20.exe",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Preview = Export fix: new projects now default to NO transition and NO effect (hard cut) — nothing pre-applied; apply transitions/effects manually or keep normal. Saved projects keep their saved values.",
-    "Black-frame fix: exports never paint a black frame at a scene start. When you choose Slow Fade (or Dissolve) manually, it now renders as a smooth cross-dissolve like the preview — previous scene fading out under the incoming image — never black. First scene starts at full brightness, no black frame at 0.0s.",
-    "Captions and timecode are unchanged in this version."
+    "Timecode Mastery: Spanish split words + forced largest-gap split — windows now NEVER exceed their style's MAX (5s for Ink Stickman / Psychology 2D / Military Showcase / Pixar 3D / Relationship Monochrome; 8s for all other styles including Simple History and the new Cinematic History), in any language. Spanish sentences that used to stay whole at 10-12s now split cleanly at y / cuando / pero / porque / si and other Spanish connectors.",
+    "Timecode rule table updated: Military Showcase, Pixar 3D Cartoon and Relationship Monochrome now use the fast 3-5s rule; Simple History now uses the 5-8s rule.",
+    "New style #21 — Cinematic History (illustrated history documentary) in Step 3.",
+    "Captions are unchanged in this version."
   ],
-  "note": "v1.0.19 (Round 48): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.19 and attach APEX-AI-MEDIA-Team-v1.0.19.exe and APEX-AI-MEDIA-Admin-v1.0.19.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.20 (Round 49): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.20 and attach APEX-AI-MEDIA-Team-v1.0.20.exe and APEX-AI-MEDIA-Admin-v1.0.20.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
