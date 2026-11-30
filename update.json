@@ -1,10 +1,12 @@
 {
-  "version": "1.0.16",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.16/APEX-AI-MEDIA-Team-v1.0.16.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.16/APEX-AI-MEDIA-Admin-v1.0.16.exe",
+  "version": "1.0.18",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.18/APEX-AI-MEDIA-Team-v1.0.18.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.18/APEX-AI-MEDIA-Admin-v1.0.18.exe",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "3–7s split rule for Ink Stickman, Simple History and Psychology 2D White Stickman — break at the first dot or comma after 3s (or after 5s if none by then), or at 7s on he / she / and; both halves must be complete sentences of 3s or more, otherwise the window stays whole and flagged; long windows over 7s are flagged, merges never cross 7s, and a short window that cannot merge forward now merges backward — all other styles keep the global 5–8s rule"
+    "Heartbeat fix: app heartbeat 60s to 30 min + write once on open and once on close, ACTIVE threshold about 35 min — stops the Cloudflare KV 1,000 PUTs/day free limit being crossed (was about 1,440 PUTs/day/PC)",
+    "Timecode rule v3 for Ink Stickman, Simple History and Psychology 2D White Stickman: MIN 3s / MAX 5s — close at the first dot or comma after 3s, else split at 5s on he / she / and or a capital word (I excluded); both halves must be 3s or more, otherwise the window stays whole and flagged; merges never cross 5s — all other styles keep the global 5–8s rule",
+    "Prompt improvements: every Ink prompt now carries the reference-image instruction (match the hero to ink-stickman-1.jpg); every prompt for Ink, Simple History and Psychology 2D states WHO + WHAT + WHERE + MOOD exactly as the sentence says; prompt self-check is a silent generation-time rule (no warnings)"
   ],
-  "note": "v1.0.16 (Round 45): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.16 and attach APEX-AI-MEDIA-Team-v1.0.16.exe and APEX-AI-MEDIA-Admin-v1.0.16.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.18 (Round 47): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.18 and attach APEX-AI-MEDIA-Team-v1.0.18.exe and APEX-AI-MEDIA-Admin-v1.0.18.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
