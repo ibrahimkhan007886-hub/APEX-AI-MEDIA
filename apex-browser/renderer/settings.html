@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings — Apex Browser</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #0f1115; color: #e8eaed; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 24px 20px 48px; }
+    h1 { font-size: 24px; margin: 0 0 4px; }
+    .sub { color: #9aa0a6; margin: 0 0 24px; font-size: 14px; }
+    section { background: #1a1d23; border: 1px solid #2a2e37; border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+    h2 { font-size: 17px; margin: 0 0 16px; }
+    h3 { font-size: 14px; margin: 20px 0 10px; color: #c7ccd4; }
+    label { display: block; font-size: 13px; color: #c7ccd4; margin-bottom: 6px; }
+    input[type="text"], input[type="email"], input[type="password"], select {
+      width: 100%; padding: 9px 10px; border-radius: 6px; border: 1px solid #3a3f4a;
+      background: #12141a; color: #e8eaed; font-size: 14px; margin-bottom: 12px;
+    }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #262a33; }
+    .row:first-of-type { border-top: none; }
+    .row .label { flex: 1; }
+    .row .label strong { display: block; font-size: 14px; font-weight: 600; color: #e8eaed; }
+    .row .label span { font-size: 12px; color: #9aa0a6; }
+    .toggle { position: relative; width: 44px; height: 24px; flex: none; }
+    .toggle input { opacity: 0; width: 0; height: 0; }
+    .toggle .slider { position: absolute; inset: 0; background: #3a3f4a; border-radius: 24px; cursor: pointer; transition: background .2s; }
+    .toggle .slider::before { content: ""; position: absolute; width: 18px; height: 18px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: transform .2s; }
+    .toggle input:checked + .slider { background: #2f7df6; }
+    .toggle input:checked + .slider::before { transform: translateX(20px); }
+    .note { font-size: 12px; color: #9aa0a6; margin: -6px 0 12px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    button { padding: 9px 16px; border-radius: 6px; border: 1px solid #3a3f4a; background: #23262e; color: #e8eaed; font-size: 14px; cursor: pointer; }
+    button.primary { background: #2f7df6; border-color: #2f7df6; color: #fff; }
+    button:disabled { opacity: .6; cursor: default; }
+    #status { font-size: 13px; color: #8ab4f8; min-height: 18px; margin-top: 12px; }
+    .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .plan { border: 1px solid #2a2e37; border-radius: 8px; padding: 16px; background: #12141a; }
+    .plan.current { border-color: #2f7df6; }
+    .plan h3 { margin: 0 0 6px; font-size: 15px; color: #e8eaed; }
+    .plan .price { font-size: 20px; font-weight: 700; margin: 0 0 10px; }
+    .plan .price small { font-size: 12px; font-weight: 400; color: #9aa0a6; }
+    .plan ul { margin: 0 0 14px; padding-left: 18px; font-size: 13px; color: #c7ccd4; }
+    .plan ul li { margin-bottom: 4px; }
+    .badge { display: inline-block; font-size: 11px; background: #2f7df6; color: #fff; border-radius: 4px; padding: 2px 6px; margin-left: 6px; vertical-align: middle; }
+    .proxy-note { font-size: 13px; color: #9aa0a6; }
+    .proxy-note a { color: #8ab4f8; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Settings</h1>
+    <p class="sub">Manage your account, preferences, browser behaviour and subscription.</p>
+
+    <!-- Account -->
+    <section id="account-section" aria-labelledby="account-heading">
+      <h2 id="account-heading">Account</h2>
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="user@example.com" autocomplete="username" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="user@example.com" autocomplete="email" />
+
+      <h3>Change password</h3>
+      <label for="current-password">Current password</label>
+      <input type="password" id="current-password" autocomplete="current-password" />
+      <label for="new-password">New password</label>
+      <input type="password" id="new-password" autocomplete="new-password" />
+      <label for="confirm-password">Confirm new password</label>
+      <input type="password" id="confirm-password" autocomplete="new-password" />
+
+      <div class="row">
+        <div class="label"><strong>Two-Factor Authentication</strong><span>Add an extra layer of security to your account.</span></div>
+        <label class="toggle"><input type="checkbox" id="two-factor" /><span class="slider"></span></label>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="manage-account">Manage account</button>
+      </div>
+    </section>
+
+    <!-- Preferences -->
+    <section id="preferences-section" aria-labelledby="preferences-heading">
+      <h2 id="preferences-heading">Preferences</h2>
+
+      <div class="row">
+        <div class="label"><strong>Cloud saving</strong><span>Sync your profiles and settings to the cloud.</span></div>
+        <label class="toggle"><input type="checkbox" id="cloud-saving" /><span class="slider"></span></label>
+      </div>
+      <p class="note">Cloud saving is OFF by default for privacy.</p>
+
+      <label for="server-location">Server location</label>
+      <select id="server-location">
+        <option>United States</option>
+        <option>United Kingdom</option>
+        <option>Germany</option>
+        <option>Netherlands</option>
+        <option>Canada</option>
+      </select>
+
+      <div class="row">
+        <div class="label"><strong>Enable auto proxy checker</strong><span>Automatically check your proxies and show their status.</span></div>
+        <label class="toggle"><input type="checkbox" id="auto-proxy-checker" checked /><span class="slider"></span></label>
+      </div>
+
+      <div class="row">
+        <div class="label"><strong>Check proxy before launch</strong><span>Start dabate hi proxy check hogi — proxy fail ho to browser open nahi hoga, real IP kabhi leak nahi hogi.</span></div>
+        <label class="toggle"><input type="checkbox" id="check-proxy-before-launch" checked /><span class="slider"></span></label>
+      </div>
+
+      <div class="row">
+        <div class="label"><strong>Confirm before closing application</strong><span>Ask before quitting Apex Browser.</span></div>
+        <label class="toggle"><input type="checkbox" id="confirm-before-closing" checked /><span class="slider"></span></label>
+      </div>
+
+      <h3>Fingerprint settings</h3>
+      <label for="min-resolution">Minimum screen resolution</label>
+      <select id="min-resolution">
+        <option value="1280x960" selected>1280x960</option>
+        <option value="1024x768">1024x768</option>
+        <option value="1366x768">1366x768</option>
+      </select>
+      <label for="max-resolution">Maximum screen resolution</label>
+      <select id="max-resolution">
+        <option value="5120x2880" selected>5120x2880</option>
+        <option value="3840x2160">3840x2160</option>
+        <option value="2560x1440">2560x1440</option>
+      </select>
+      <div class="row">
+        <div class="label"><strong>Use the latest useragent on new profiles</strong><span>New profiles start with the most recent user agent.</span></div>
+        <label class="toggle"><input type="checkbox" id="latest-useragent" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Enable webcam by default</strong><span>Allow webcam access on new profiles unless changed.</span></div>
+        <label class="toggle"><input type="checkbox" id="webcam-default" /><span class="slider"></span></label>
+      </div>
+    </section>
+
+    <!-- Browser -->
+    <section id="browser-section" aria-labelledby="browser-heading">
+      <h2 id="browser-heading">Browser</h2>
+
+      <div class="row">
+        <div class="label"><strong>Save passwords in browser</strong></div>
+        <label class="toggle"><input type="checkbox" id="save-passwords" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Save browsing history</strong></div>
+        <label class="toggle"><input type="checkbox" id="save-history" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Run without sandbox</strong></div>
+        <label class="toggle"><input type="checkbox" id="run-without-sandbox" /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Restore sessions on launch</strong></div>
+        <label class="toggle"><input type="checkbox" id="restore-sessions" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Open whatismyipaddress.com on launch</strong><span>First tab me IP + country turant dikhega — proxy IP change hui ya nahi, ek nazar me pata chalega.</span></div>
+        <label class="toggle"><input type="checkbox" id="open-ip-check-on-launch" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Keep me logged in (save Gmail session)</strong><span>Browser band karke dobara kholo to Gmail logged-in rahega, baar-baar logout nahi hoga — Chrome jaisa.</span></div>
+        <label class="toggle"><input type="checkbox" id="keep-logged-in" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Show color badges on profiles</strong></div>
+        <label class="toggle"><input type="checkbox" id="color-badges" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Block TURN servers</strong></div>
+        <label class="toggle"><input type="checkbox" id="block-turn" /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Use Google STUN server</strong></div>
+        <label class="toggle"><input type="checkbox" id="use-google-stun" checked /><span class="slider"></span></label>
+      </div>
+      <div class="row">
+        <div class="label"><strong>Hide logo in browser UI</strong></div>
+        <label class="toggle"><input type="checkbox" id="hide-logo" /><span class="slider"></span></label>
+      </div>
+
+      <label for="window-name" style="margin-top:12px;">Browser window name</label>
+      <select id="window-name">
+        <option value="profile" selected>Show tab profile name</option>
+        <option value="apex">Apex Browser</option>
+        <option value="none">None</option>
+      </select>
+    </section>
+
+    <!-- Subscription -->
+    <section id="subscription-section" aria-labelledby="subscription-heading">
+      <h2 id="subscription-heading">Subscription</h2>
+      <p id="current-plan" class="sub">Current plan: Free</p>
+      <div class="plans" id="plans"></div>
+      <p class="note" style="margin-top:12px;">Upgrades are coming soon. No payment is collected in this version.</p>
+    </section>
+
+    <!-- Proxy Shop note (owned by the app-shell agent) -->
+    <section aria-labelledby="proxy-shop-heading">
+      <h2 id="proxy-shop-heading">Proxy Shop</h2>
+      <p class="proxy-note">Proxies are bought and managed in the <a href="#" id="proxy-shop-link">Proxy Shop</a>. See the Proxy Shop in the main app for available proxies and pricing.</p>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="primary" id="save-settings">Save settings</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="./settings.js"></script>
+</body>
+</html>

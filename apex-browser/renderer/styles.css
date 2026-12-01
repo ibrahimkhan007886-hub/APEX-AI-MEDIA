@@ -1,0 +1,69 @@
+:root {
+  --bg: #f4f6f8; --surface: #ffffff; --surface-muted: #eef1f4;
+  --text: #1a2330; --muted: #64748b; --border: #dbe2ea;
+  --accent: #2563eb; --on-accent: #ffffff; --danger: #dc2626; --ok: #16a34a;
+  --shadow: rgba(15, 23, 42, .12);
+}
+[data-theme="dark"] {
+  --bg: #0f141b; --surface: #171e28; --surface-muted: #1f2937;
+  --text: #e6edf3; --muted: #94a3b8; --border: #2b3646;
+  --accent: #3b82f6; --on-accent: #ffffff; --danger: #f87171; --ok: #4ade80;
+  --shadow: rgba(0, 0, 0, .4);
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+#app { display: flex; min-height: 100vh; }
+#sidebar { width: 220px; flex-shrink: 0; background: var(--surface); border-right: 1px solid var(--border); padding: 16px 12px; display: flex; flex-direction: column; gap: 16px; }
+.logo { font-size: 20px; font-weight: 700; padding: 4px 8px; }
+.logo span { color: var(--accent); font-weight: 400; }
+#sidebar nav { display: flex; flex-direction: column; gap: 4px; }
+.nav-item { text-align: left; padding: 9px 10px; border: 1px solid transparent; border-radius: 8px; background: none; color: var(--text); cursor: pointer; font-size: 14px; }
+.nav-item:hover { background: var(--surface-muted); }
+.nav-item.active { background: var(--surface-muted); border-color: var(--border); font-weight: 600; }
+.sidebar-footer { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
+.edition-badge { font-size: 12px; color: var(--muted); padding: 0 8px; }
+#main { flex: 1; padding: 20px 24px; min-width: 0; }
+#topbar { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+button { cursor: pointer; font: inherit; }
+#new-profile-btn, #dialog-save { background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 14px; }
+#search-input { flex: 1; min-width: 200px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); }
+#filter-select, select, input[type="text"], input[type="search"], input[type="number"], input[type="password"] { padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); }
+.banner { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; border-radius: 8px; padding: 10px 14px; margin-bottom: 16px; }
+[data-theme="dark"] .banner { background: #451a03; color: #fde68a; border-color: #92400e; }
+.banner button { background: none; border: none; color: inherit; font-weight: 700; text-decoration: underline; }
+.hidden { display: none !important; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+tr:last-child td { border-bottom: none; }
+.empty { color: var(--muted); text-align: center; }
+.status { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.status.Ready { background: #dcfce7; color: #166534; }
+.status.Launched { background: #dbeafe; color: #1e40af; }
+[data-theme="dark"] .status.Ready { background: #14532d; color: #bbf7d0; }
+[data-theme="dark"] .status.Launched { background: #1e3a8a; color: #bfdbfe; }
+.tag { display: inline-block; background: var(--surface-muted); border: 1px solid var(--border); border-radius: 999px; padding: 1px 7px; font-size: 12px; margin-right: 4px; }
+.row-actions { display: flex; gap: 6px; align-items: center; }
+.row-actions button { background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: 5px 9px; }
+.row-actions button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+dialog { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); width: min(560px, 94vw); box-shadow: 0 12px 40px var(--shadow); }
+dialog::backdrop { background: rgba(0, 0, 0, .45); }
+.tabs { display: flex; gap: 4px; margin: 12px 0; border-bottom: 1px solid var(--border); }
+.tab { background: none; border: none; border-bottom: 2px solid transparent; padding: 8px 12px; color: var(--muted); }
+.tab.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+.tab-panel label { display: block; margin-bottom: 10px; font-size: 13px; }
+.tab-panel label input, .tab-panel label select { display: block; width: 100%; margin-top: 4px; }
+.tab-panel label input[type="checkbox"] { display: inline-block; width: auto; margin: 0 6px 0 0; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+#dialog-cancel { background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 8px 14px; }
+#toast { position: fixed; bottom: 16px; right: 16px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 6px 24px var(--shadow); border-radius: 8px; padding: 10px 14px; max-width: 420px; }
+#toast:empty { display: none; }
+.view h2 { margin-top: 0; }
+.gmail-note { color: var(--muted); font-size: 13px; }
+.gmail-warning { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; border-radius: 8px; padding: 8px 10px; font-size: 13px; }
+[data-theme="dark"] .gmail-warning { background: #451a03; color: #fde68a; border-color: #92400e; }
+.gmail-row { display: flex; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.gmail-row:last-child { border-bottom: none; }
+.gmail-row .gmail-addr { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.gmail-row .gmail-active { color: var(--ok); font-weight: 600; font-size: 12px; }
+.gmail-row button { background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: 4px 8px; font-size: 12px; }

@@ -1,0 +1,57 @@
+{
+  "author": "Apex",
+  "build": {
+    "appId": "com.apex.browser",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "src/**/*",
+      "package.json",
+      "build/icon.png",
+      "build/icon.ico"
+    ],
+    "linux": {
+      "arch": [
+        "x64"
+      ],
+      "icon": "build/icon.png",
+      "target": "AppImage"
+    },
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "oneClick": false
+    },
+    "productName": "Apex Browser",
+    "win": {
+      "arch": [
+        "x64"
+      ],
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  },
+  "dependencies": {},
+  "description": "Apex Browser V1.3 - an original Electron desktop browser with per-profile proxy and fingerprint management for Windows 10/11 64-bit. V1.3 fixes the blank-white launched window: real browser chrome (toolbar, tabs, address bar), proxy-auth handling, and an in-window error page with Retry. V1.2 adds check-before-launch proxy gating, auto-open https://whatismyipaddress.com as the first tab, and persistent Gmail login (Chrome jaisa).",
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "name": "apex-browser",
+  "private": true,
+  "scripts": {
+    "build:linux": "electron-builder --linux -c build/electron-builder.json",
+    "build:win": "electron-builder --win -c build/electron-builder.json",
+    "start": "electron .",
+    "test": "node tests/run-all.js"
+  },
+  "version": "1.3.0"
+}

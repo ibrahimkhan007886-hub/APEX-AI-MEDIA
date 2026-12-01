@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Browser</title>
+<link rel="stylesheet" href="profile-browser.css">
+</head>
+<body>
+<div id="browser-chrome">
+  <!-- Tab strip -->
+  <div id="tab-bar" role="tablist" aria-label="Open tabs">
+    <div id="tabs"></div>
+    <button id="new-tab-btn" type="button" title="New tab" aria-label="New tab">+</button>
+  </div>
+
+  <!-- Navigation toolbar -->
+  <div id="toolbar">
+    <button id="back-btn" type="button" title="Back" aria-label="Back">&#8592;</button>
+    <button id="forward-btn" type="button" title="Forward" aria-label="Forward">&#8594;</button>
+    <button id="reload-btn" type="button" title="Reload" aria-label="Reload">&#8635;</button>
+    <span id="loading-spinner" class="hidden" title="Loading" aria-label="Loading"></span>
+    <input id="address-bar" type="text" placeholder="Search or type a URL" aria-label="Address bar" spellcheck="false" autocomplete="off">
+    <span id="brand" title="Apex Browser">Apex</span>
+  </div>
+
+  <!-- Load-error area (hidden unless the active tab fails to load).
+       The error page itself is built by src/error-page.js (agent B);
+       this bar only surfaces the failure the main process reports. -->
+  <div id="error-bar" class="hidden" role="alert">
+    <span id="error-message"></span>
+    <button id="error-retry-btn" type="button">Retry</button>
+    <button id="error-dismiss-btn" type="button" title="Dismiss" aria-label="Dismiss error">&#215;</button>
+  </div>
+</div>
+
+<!-- Covered by the active BrowserView once it attaches. If no view is
+     attached yet (or the view fails), the user sees this instead of a
+     blank white window. -->
+<div id="view-host">
+  <p id="view-host-message">Loading&hellip;</p>
+</div>
+
+<script src="profile-browser.js"></script>
+</body>
+</html>

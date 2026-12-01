@@ -1,0 +1,41 @@
+{
+  "appId": "com.apex.browser",
+  "copyright": "Copyright \u00a9 Apex Browser",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "main.js",
+    "preload.js",
+    "renderer/**/*",
+    "src/**/*",
+    "package.json",
+    "build/icon.png",
+    "build/icon.ico"
+  ],
+  "nsis": {
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "oneClick": false,
+    "shortcutName": "Apex Browser"
+  },
+  "portable": {
+    "artifactName": "${productName}-${version}-portable-${arch}.${ext}"
+  },
+  "productName": "Apex Browser",
+  "win": {
+    "artifactName": "${productName}-${version}-setup-${arch}.${ext}",
+    "icon": "build/icon.ico",
+    "target": [
+      "nsis",
+      "portable"
+    ]
+  },
+  "linux": {
+    "icon": "build/icon.png",
+    "target": [
+      "AppImage"
+    ]
+  }
+}

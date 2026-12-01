@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Browser</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="logo">Apex <span>Browser</span></div>
+    <nav>
+      <button class="nav-item active" data-view="profiles">Profiles</button>
+      <button class="nav-item" data-view="proxy-library">Proxy Library</button>
+      <button class="nav-item" data-view="proxy-shop">Proxy Shop</button>
+      <button class="nav-item" data-view="assets">Browser Assets</button>
+      <button class="nav-item" data-view="team">Team</button>
+      <button class="nav-item" data-view="settings">Settings</button>
+      <button class="nav-item" data-view="trash">Trash</button>
+    </nav>
+    <div class="sidebar-footer">
+      <button id="theme-toggle" type="button">Light / Dark</button>
+      <div id="edition-badge" class="edition-badge">Public edition</div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <header id="topbar">
+      <button id="new-profile-btn" type="button">+ New Profile</button>
+      <input id="search-input" type="search" placeholder="Search profiles by name, group or tag…" aria-label="Search profiles">
+      <select id="filter-select" aria-label="Filter profiles">
+        <option value="all">All profiles</option>
+        <option value="Ready">Ready</option>
+        <option value="Launched">Launched</option>
+        <option value="pinned">Pinned</option>
+        <option value="disabled">Disabled</option>
+      </select>
+    </header>
+
+    <div id="limit-banner" class="banner hidden" role="alert">
+      Maximum profiles used — <button id="upgrade-btn" type="button">Upgrade</button> to add more profiles.
+    </div>
+
+    <!-- V1.3 — visible launch / proxy-check result (checking, Connected with
+         IP + Country + Timezone + Ping, or the block error). Persists until
+         the next Start; the toast is only the short-lived copy. -->
+    <div id="launch-status" class="banner hidden" role="status" aria-live="polite"></div>
+
+    <section id="view-profiles" class="view">
+      <table id="profile-table">
+        <thead>
+          <tr>
+            <th>Name</th><th>Proxy IP</th><th>Gmail</th><th>Group</th><th>Tags</th>
+            <th>Status</th><th>Browser version</th><th>Last edit</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="profile-tbody">
+          <tr><td colspan="9" class="empty">No profiles yet — click “New Profile” to create one.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="view-proxy-library" class="view hidden">
+      <h2>Proxy Library</h2>
+      <p>Saved proxies live here. This view is provided by the Proxy Library module.</p>
+      <div id="proxy-library-slot"><!-- renderer/proxy-ui.js mounts here when present --></div>
+    </section>
+
+    <section id="view-proxy-shop" class="view hidden">
+      <h2>Proxy Shop</h2>
+      <p>Buy proxies from your provider. No credentials are stored in this app shell.</p>
+    </section>
+
+    <section id="view-assets" class="view hidden">
+      <h2>Browser Assets</h2>
+      <p>Extensions and browser assets are managed here.</p>
+    </section>
+
+    <section id="view-team" class="view hidden">
+      <h2>Team</h2>
+      <p>Team members and shared profiles are managed here.</p>
+    </section>
+
+    <section id="view-settings" class="view hidden">
+      <h2>Settings</h2>
+      <p id="settings-summary">Loading settings…</p>
+    </section>
+
+    <section id="view-trash" class="view hidden">
+      <h2>Trash</h2>
+      <p>Deleted profiles are listed here when Trash support is added.</p>
+    </section>
+  </main>
+</div>
+
+<!-- Create / Edit Profile dialog -->
+<dialog id="profile-dialog">
+  <form id="profile-form" method="dialog">
+    <h2 id="dialog-title">New Profile</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab active" data-tab="general">General</button>
+      <button type="button" class="tab" data-tab="gmail">Gmail (max 3)</button>
+      <button type="button" class="tab" data-tab="proxy">Proxy</button>
+      <button type="button" class="tab" data-tab="fingerprint">Fingerprint</button>
+      <button type="button" class="tab" data-tab="extra">Extra</button>
+    </div>
+
+    <div class="tab-panel" data-panel="general">
+      <label>Name <input name="name" required maxlength="80" placeholder="e.g. Shopping — US"></label>
+      <label>Group <input name="group" maxlength="60" placeholder="Default"></label>
+      <label>Tags (comma separated) <input name="tags" placeholder="shopping, us"></label>
+      <label>Operating system
+        <select name="os"><option>Windows</option></select>
+      </label>
+      <label>Browser <input name="browser" value="Apex Engine" readonly></label>
+      <label>Browser version <input name="browserVersion" value="1.0" readonly></label>
+    </div>
+
+    <div class="tab-panel hidden" data-panel="gmail">
+      <p class="gmail-note">Up to 3 Gmail accounts per profile. Sign in inside the launched browser — Apex Browser never stores Gmail passwords.</p>
+      <p class="gmail-warning hidden" id="gmail-warning">Google can link multiple Gmails in the same profile — 1 Gmail per profile is safest for YouTube multi-channel, 3 is allowed as you requested.</p>
+      <div id="gmail-list"><p class="empty">No Gmail added yet (0/3).</p></div>
+      <label>Gmail address <input id="gmail-email-input" type="email" placeholder="e.g. yourchannel@gmail.com" maxlength="120"></label>
+      <label>Label (optional) <input id="gmail-label-input" placeholder="e.g. Main channel"></label>
+      <button type="button" id="gmail-add-btn">Add Gmail</button>
+      <span id="gmail-add-result" aria-live="polite"></span>
+    </div>
+
+    <div class="tab-panel hidden" data-panel="proxy">
+      <label>Proxy mode
+        <select name="proxy.mode">
+          <option value="none">No proxy (direct)</option>
+          <option value="custom">Custom proxy</option>
+          <option value="library">From Proxy Library</option>
+          <option value="free">Free proxy</option>
+        </select>
+      </label>
+      <label>Protocol
+        <select name="proxy.protocol">
+          <option>SOCKS5</option><option>HTTP</option><option>HTTPS</option>
+        </select>
+      </label>
+      <label>Host <input name="proxy.host" placeholder="203.0.113.10"></label>
+      <label>Port <input name="proxy.port" type="number" min="1" max="65535" placeholder="1080"></label>
+      <label>Username <input name="proxy.username" autocomplete="off" placeholder="optional"></label>
+      <label>Password <input name="proxy.password" type="password" autocomplete="off" placeholder="optional"></label>
+      <label><input type="checkbox" name="proxy.rotating"> Rotating proxy</label>
+      <label>Provider <input name="proxy.provider" value="Main provider"></label>
+      <button type="button" id="check-proxy-btn">Check Proxy</button>
+      <span id="check-proxy-result" aria-live="polite"></span>
+    </div>
+
+    <div class="tab-panel hidden" data-panel="fingerprint">
+      <label>WebRTC
+        <select name="fingerprint.webrtc">
+          <option value="altered">Altered</option>
+          <option value="real">Real</option>
+          <option value="disabled">Disabled</option>
+        </select>
+      </label>
+      <label><input type="checkbox" name="fingerprint.fillWebRTC" checked> Fill WebRTC IP from proxy</label>
+      <label>Geolocation
+        <select name="fingerprint.geolocation">
+          <option value="prompt">Prompt</option>
+          <option value="allow">Allow</option>
+          <option value="block">Block</option>
+        </select>
+      </label>
+      <label><input type="checkbox" name="fingerprint.fillLocation" checked> Fill location from proxy</label>
+      <label><input type="checkbox" name="fingerprint.customDNS"> Custom DNS</label>
+    </div>
+
+    <div class="tab-panel hidden" data-panel="extra">
+      <label><input type="checkbox" name="settings.savePasswords" checked> Save passwords</label>
+      <label><input type="checkbox" name="settings.saveHistory" checked> Save history</label>
+      <label><input type="checkbox" name="settings.restoreSessions" checked> Restore sessions</label>
+      <label><input type="checkbox" name="settings.colorBadges" checked> Colour badges</label>
+      <label><input type="checkbox" name="settings.useGoogleSTUN" checked> Use Google STUN</label>
+      <label><input type="checkbox" name="settings.blockTURN"> Block TURN</label>
+      <label>Window name <input name="settings.windowName" value="profile"></label>
+      <label><input type="checkbox" name="settings.openIpCheckOnLaunch" checked> Open whatismyipaddress.com on launch (first tab shows proxy IP + country)</label>
+      <label><input type="checkbox" name="settings.keepLoggedIn" checked> Keep me logged in — Gmail stays signed in when the browser is reopened (Chrome jaisa)</label>
+    </div>
+
+    <div class="dialog-actions">
+      <button type="button" id="dialog-cancel">Cancel</button>
+      <button type="submit" id="dialog-save">Save Profile</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

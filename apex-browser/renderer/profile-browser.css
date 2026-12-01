@@ -1,0 +1,128 @@
+/* profile-browser.css — toolbar + tab strip for the profile browser window.
+   Light theme, same tokens as renderer/styles.css (APEX blue accent).
+   Total chrome height MUST stay 84px (tab bar 36px + toolbar 48px) to match
+   TOOLBAR_HEIGHT in src/browser-window.js, which reserves that space for
+   the BrowserView below. The error bar overlays the top of the view area
+   instead of adding height, so showing it never shifts the page. */
+
+:root {
+  --bg: #f4f6f8; --surface: #ffffff; --surface-muted: #eef1f4;
+  --text: #1a2330; --muted: #64748b; --border: #dbe2ea;
+  --accent: #2563eb; --on-accent: #ffffff; --danger: #dc2626;
+  --shadow: rgba(15, 23, 42, .12);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg); color: var(--text);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+}
+
+.hidden { display: none !important; }
+button { cursor: pointer; font: inherit; color: var(--text); }
+button:disabled { opacity: .4; cursor: default; }
+
+/* --- Tab strip: 36px --- */
+#tab-bar {
+  height: 36px; flex: 0 0 36px;
+  display: flex; align-items: stretch;
+  background: var(--surface-muted);
+  border-bottom: 1px solid var(--border);
+  padding: 4px 4px 0 8px; gap: 4px;
+  user-select: none;
+}
+#tabs { display: flex; align-items: stretch; gap: 4px; min-width: 0; flex: 1; overflow: hidden; }
+.tab {
+  display: flex; align-items: center; gap: 6px;
+  min-width: 0; max-width: 200px; flex: 1 1 160px;
+  padding: 0 6px 0 10px;
+  background: transparent; border: 1px solid transparent; border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  color: var(--muted); text-align: left;
+}
+.tab:hover { background: var(--surface); color: var(--text); }
+.tab.active { background: var(--surface); color: var(--text); border-color: var(--border); font-weight: 600; }
+.tab-title {
+  flex: 1; min-width: 0; overflow: hidden;
+  white-space: nowrap; text-overflow: ellipsis;
+}
+.tab.loading .tab-title { color: var(--muted); font-style: italic; }
+.tab-close {
+  flex: 0 0 auto; width: 18px; height: 18px; line-height: 1;
+  border: none; border-radius: 50%; background: transparent;
+  color: var(--muted); font-size: 14px; padding: 0;
+}
+.tab-close:hover { background: var(--border); color: var(--text); }
+.tab-spinner {
+  flex: 0 0 auto; width: 12px; height: 12px;
+  border: 2px solid var(--border); border-top-color: var(--accent);
+  border-radius: 50%; animation: spin 0.8s linear infinite;
+}
+#new-tab-btn {
+  flex: 0 0 auto; width: 28px; margin-bottom: 4px;
+  border: none; border-radius: 6px; background: transparent;
+  font-size: 18px; line-height: 1; color: var(--muted);
+}
+#new-tab-btn:hover { background: var(--surface); color: var(--text); }
+
+/* --- Toolbar: 48px --- */
+#toolbar {
+  height: 48px; flex: 0 0 48px;
+  display: flex; align-items: center; gap: 6px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0 10px;
+}
+#toolbar button {
+  flex: 0 0 auto; width: 32px; height: 32px;
+  border: none; border-radius: 50%; background: transparent;
+  font-size: 17px; line-height: 1;
+}
+#toolbar button:hover:not(:disabled) { background: var(--surface-muted); }
+#address-bar {
+  flex: 1; min-width: 0; height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--border); border-radius: 999px;
+  background: var(--surface-muted); color: var(--text);
+  font: inherit; outline: none;
+}
+#address-bar:focus { background: var(--surface); border-color: var(--accent); box-shadow: 0 0 0 2px rgba(37, 99, 235, .2); }
+#brand {
+  flex: 0 0 auto; font-weight: 700; color: var(--accent);
+  padding: 0 4px; user-select: none;
+}
+#brand::after { content: " Browser"; font-weight: 400; color: var(--muted); }
+
+/* --- Loading spinner (toolbar) --- */
+#loading-spinner {
+  flex: 0 0 auto; width: 16px; height: 16px;
+  border: 2px solid var(--border); border-top-color: var(--accent);
+  border-radius: 50%; animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* --- Error bar: overlays the top of the view area, never shifts layout --- */
+#error-bar {
+  position: absolute; top: 84px; left: 0; right: 0; z-index: 10;
+  display: flex; align-items: center; gap: 10px;
+  background: #fef3c7; color: #92400e;
+  border-bottom: 1px solid #fcd34d;
+  padding: 8px 12px; font-size: 13px;
+}
+#error-message { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#error-bar button {
+  flex: 0 0 auto; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 6px; padding: 4px 10px;
+}
+#error-dismiss-btn { padding: 4px 8px !important; font-size: 15px; }
+
+/* --- View host: visible only before the BrowserView attaches --- */
+#view-host {
+  flex: 1; min-height: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg); color: var(--muted);
+}
+#view-host-message { font-size: 14px; }
