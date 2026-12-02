@@ -1,13 +1,11 @@
 {
-  "version": "1.0.22",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.22/APEX-AI-MEDIA-Team-v1.0.22.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.22/APEX-AI-MEDIA-Admin-v1.0.22.exe",
+  "version": "1.0.24",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.24/APEX-AI-MEDIA-Team-v1.0.24.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.24/APEX-AI-MEDIA-Admin-v1.0.24.exe",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Custom Styles: add your own image styles — from a YouTube link (8 frames analysed automatically) or written yourself — and manage them from Home. Your styles appear at the top of the style grid with a green ready dot, and they survive restarts and updates. Built-in styles can be overridden or hidden (never deleted).",
-    "Captions are now OFF by default for new projects — turn them on with the captions toggle whenever you want them. Saved projects keep their own caption setting, and captions still turn on automatically when you generate or paste caption text.",
-    "New APEX AI MEDIA logo — now the app icon (taskbar, window and exe) and in the header next to the APEX AI MEDIA name.",
-    "Transitions panel redesigned: pick a transition, then tap 'Apply to All Scenes' or 'This Scene Only' in one fixed place at the bottom of the panel; smaller, clearer transition tiles with plain-English names."
+    "Transcribe 413 fixed — audio no longer fails with 'Chunk is over 25 MB', even on PCs where the audio device runs at 96 kHz. Chunks are now resampled to 16 kHz (always about 5.8 MB per 3 minutes), a decode failure splits the file into small parts instead of sending it whole, and a hard guard makes sure no chunk over 25 MB is ever sent to Groq.",
+    "Includes everything from v1.0.23: Custom Styles inside the Audio to Image Prompts box, captions OFF by default for new projects, the new APEX logo, and the redesigned transitions panel."
   ],
-  "note": "v1.0.22 (Round 51): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.22 and attach APEX-AI-MEDIA-Team-v1.0.22.exe and APEX-AI-MEDIA-Admin-v1.0.22.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.24 (Round 53): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.24 and attach APEX-AI-MEDIA-Team-v1.0.24.exe and APEX-AI-MEDIA-Admin-v1.0.24.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
