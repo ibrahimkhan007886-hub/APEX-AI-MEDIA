@@ -1,11 +1,20 @@
 {
-  "version": "1.0.24",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.24/APEX-AI-MEDIA-Team-v1.0.24.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.24/APEX-AI-MEDIA-Admin-v1.0.24.exe",
+  "version": "1.0.25",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.25/APEX-AI-MEDIA-Team-v1.0.25.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.25/APEX-AI-MEDIA-Admin-v1.0.25.exe",
+  "sizeTeam": 135909393,
+  "md5Team": "6085eafc5e0bb98cebd514709824ae7c",
+  "sizeAdmin": 136018746,
+  "md5Admin": "608f591b16e14424382bb548142acc02",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Transcribe 413 fixed — audio no longer fails with 'Chunk is over 25 MB', even on PCs where the audio device runs at 96 kHz. Chunks are now resampled to 16 kHz (always about 5.8 MB per 3 minutes), a decode failure splits the file into small parts instead of sending it whole, and a hard guard makes sure no chunk over 25 MB is ever sent to Groq.",
-    "Includes everything from v1.0.23: Custom Styles inside the Audio to Image Prompts box, captions OFF by default for new projects, the new APEX logo, and the redesigned transitions panel."
+    "Fast Render no longer crashes on big projects — images now stream in a small sliding window and the audio mix runs in 5-minute chunks, so a 900-image, 1-hour project renders without running out of memory. A clear warning appears first if a project is still too big for the PC.",
+    "Rendering now runs off the main window, so the app stays responsive while a render is in progress, with progress, a watchdog and a safe fallback if the render window fails.",
+    "Render robustness: Normal Render saves correctly before reporting done, output streams to disk instead of RAM, stalled renders fail cleanly instead of hanging, and a failed audio mix never produces a silent video marked done.",
+    "Preview now matches export: video scenes no longer get transitions in export that preview never showed, Normal Render warns when it cannot apply a colour/audio format, masks survive wipes, and Normal Render no longer drops frames.",
+    "Ink Stickman prompts now follow the sentence's era — modern clothes for modern sentences, fur for ancient ones — and 12 more styles only show their fixed character when the sentence actually needs one.",
+    "Audio to Image Prompts and Step 2 now share one transcript per audio file, so the same audio gives the same words in both places and Groq is called once instead of twice. The Custom Styles modal black-screen is fixed and the full custom-style flow works.",
+    "Includes everything from v1.0.24: Transcribe 413 fix, Custom Styles inside the Audio to Image Prompts box, captions OFF by default for new projects, the new APEX logo, and the redesigned transitions panel."
   ],
-  "note": "v1.0.24 (Round 53): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.24 and attach APEX-AI-MEDIA-Team-v1.0.24.exe and APEX-AI-MEDIA-Admin-v1.0.24.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.25 (Round 54): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.25 and attach APEX-AI-MEDIA-Team-v1.0.25.exe and APEX-AI-MEDIA-Admin-v1.0.25.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
