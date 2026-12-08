@@ -1,18 +1,16 @@
 {
-  "version": "1.0.26",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.26/APEX-AI-MEDIA-Team-v1.0.26.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.26/APEX-AI-MEDIA-Admin-v1.0.26.exe",
-  "sizeTeam": 135914091,
-  "md5Team": "ea22f72cc1aee7d7e50b5368fc1ca1a2",
-  "sizeAdmin": 136024008,
-  "md5Admin": "f86dceb90ac4f3e5ee075c34cc4668b7",
+  "version": "1.0.27",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.27/APEX-AI-MEDIA-Team-v1.0.27.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.27/APEX-AI-MEDIA-Admin-v1.0.27.exe",
+  "sizeTeam": 136549796,
+  "md5Team": "83fe46939ec5e477449694066147b16f",
+  "sizeAdmin": 136663500,
+  "md5Admin": "0f9751778b8a0e200a5f13555bca626f",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Preview now matches export: video scenes show transitions in preview (Play and manual click), video framing matches, captions export at the same size with outline and shadow, and text overlays, stickers, masks and the frame border all reach export.",
-    "Transitions fixed properly: every transition option now works in preview on image and video scenes, export matches preview, and the random-transition toggle works with a fresh seed each time.",
-    "Auto-captions are now burned in word by word in white with the active word in yellow, in preview and export alike, with an on/off toggle — and they survive merges. Captions reuse the one shared transcript, so Groq is called once per audio file.",
-    "Normal Render now honours your colour and audio format choice: Rec. 2020 routes to Fast Render instead of silently exporting the wrong colour, and other formats are remuxed to the right container.",
-    "Includes everything from v1.0.25: Fast Render OOM fix for 900-image projects, render off the UI thread, render robustness, Ink era-aware prompts, 21-styles hardening, single transcript, and the Custom Styles modal fix."
+    "New Style #22 — Ember Ink: Timeless Watercolor Storytelling. Warm watercolor scenes with golden ember light, hand-painted texture and soft cinematic depth — for philosophy, history, relationships and travel stories. The character changes with every sentence; each scene is painted fresh from the sentence.",
+    "Ember Ink gets its own pacing: 8–12 second windows, one complete sentence per image — sentences are never cut mid-window. All other styles keep their exact windows (fast styles 3–5s, slow styles 5–8s).",
+    "Includes everything from v1.0.26: Preview matches export, every transition works in preview and export, burned-in auto-captions in white with the active word in yellow, one shared transcript so Groq is called once per audio file, Fast Render OOM fix for 900-image projects, render off the UI thread, Ink era-aware prompts, styles hardening (now 22), and the Custom Styles modal fix."
   ],
-  "note": "v1.0.26 (Round 55): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.26 and attach APEX-AI-MEDIA-Team-v1.0.26.exe and APEX-AI-MEDIA-Admin-v1.0.26.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.27 (Round 56): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.27 and attach APEX-AI-MEDIA-Team-v1.0.27.exe and APEX-AI-MEDIA-Admin-v1.0.27.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
 }
