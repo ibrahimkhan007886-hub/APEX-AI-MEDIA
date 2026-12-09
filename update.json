@@ -1,22 +1,22 @@
 {
-  "version": "1.0.28",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.28/APEX-AI-MEDIA-Team-v1.0.28.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.28/APEX-AI-MEDIA-Admin-v1.0.28.exe",
-  "size": 112923192,
-  "sizeTeam": 112923192,
-  "md5": "66948ef4fd21c514f54eb54118af777c",
-  "md5Team": "66948ef4fd21c514f54eb54118af777c",
-  "sha256": "0768e6b1f5a20aea5f7ac0934aab556e6a70c8b4b69e857c0e9909f8c1dcf880",
-  "sizeAdmin": 113028854,
-  "md5Admin": "78c26edf97999c32c1f5d636daddfc62",
-  "sha256Admin": "6e1d66c7fd3d26092a34c14b869f1959c8eef26f03af43abfaabf19c185eb458",
+  "version": "1.0.29",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.29/APEX-AI-MEDIA-Team-v1.0.29.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.29/APEX-AI-MEDIA-Admin-v1.0.29.exe",
+  "size": 112925510,
+  "sizeTeam": 112925510,
+  "md5": "de541a0dc0abe25dd59fa9da19fdf144",
+  "md5Team": "de541a0dc0abe25dd59fa9da19fdf144",
+  "sha256": "5d764c59b362ce653fcdee2c62bba0ebe6b190277e1b6079d1b5bf0a4c170623",
+  "sizeAdmin": 113035987,
+  "md5Admin": "412df1e2eb73ed8fcbdb321fc877eba1",
+  "sha256Admin": "5814254e5e941e3dc8098eb4190a582c788c76dbd16179b43fc06d5c0e347d73",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Style #23 Marcus Aurelius Stoicism (Dark Cinematic Roman Marble, 5-8s pacing, Cross Dissolve + slow zoom defaults) & Style #24 Ink Stickman Modern & Future (USA YouTube Explainer — warm relatable daylight palette, Context Bridge across split windows, Smart Dress matching each sentence, zero blue cyber overload).",
-    "Style #20 Ink Stickman Ancient / History locked 100% to pre-industrial historical scenes with sentence-wise ancient outfits — zero futuristic/sci-fi leaks.",
-    "1-Click Custom Voice Clone Studio (OpenVoice V2 CPU, zero Hugging Face login/account) with Pitch/Warmth/Clarity/Speed tuning & presets + 100% free Offline Local Whisper fallback for Step 2 & Audio-to-Prompts.",
-    "Step 5 Auto B-Roll Stock Matcher (Pexels / Pixabay), 1-Click YouTube SEO Packager (live YouTube autocomplete search-ratio tags, descriptions, chapters), and AI 1280x720 Thumbnail Maker.",
-    "CapCut Export Fidelity fix (zero overlapping captions, zero Animation Loss warnings, clean cosine-eased Line keyframes), Recent Projects full persistence across restarts, stronger FFmpeg Voice Isolation, Ctrl+Mouse Wheel timeline zoom, and Ember Ink 5-8s pacing."
+    "Style #24 Ink Stickman Future 2050 & Space/Earth Explainer: warm multi-color USA YouTube storytelling palette (zero blue wash), consistent everyday outfit locked per audio/script while changing naturally across different scripts and sentence roles, plus dedicated Mars, Moon/Space, Earth, Dream-Fire & Closing Today routing.",
+    "Hero Reference Image boxes shown across all 3 workflows (Audio-to-Prompts, Step 3, and Step 5) with Style #20 Ink Stickman Ancient/History 100% Muse original behaviour preserved.",
+    "Custom Styles & Images Delete controls: per-card Remove button + Remove All Custom + per-image clear (strictly for custom styles only; built-in #1-#24 styles protected).",
+    "Recent & Saved Projects Delete / Clear All controls with permanent disk & restart persistence.",
+    "Zoom Out & Slow Zoom Out transition bug fixed cleanly across Live Preview, Fast Render, and CapCut Draft Export (zero jump, zero black borders)."
   ],
-  "note": "v1.0.28: paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.28 and attach APEX-AI-MEDIA-Team-v1.0.28.exe and APEX-AI-MEDIA-Admin-v1.0.28.exe."
+  "note": "v1.0.29: paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.29 and attach APEX-AI-MEDIA-Team-v1.0.29.exe and APEX-AI-MEDIA-Admin-v1.0.29.exe."
 }
