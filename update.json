@@ -1,16 +1,22 @@
 {
-  "version": "1.0.27",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.27/APEX-AI-MEDIA-Team-v1.0.27.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.27/APEX-AI-MEDIA-Admin-v1.0.27.exe",
-  "sizeTeam": 136549796,
-  "md5Team": "83fe46939ec5e477449694066147b16f",
-  "sizeAdmin": 136663500,
-  "md5Admin": "0f9751778b8a0e200a5f13555bca626f",
+  "version": "1.0.28",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.28/APEX-AI-MEDIA-Team-v1.0.28.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.28/APEX-AI-MEDIA-Admin-v1.0.28.exe",
+  "size": 112923192,
+  "sizeTeam": 112923192,
+  "md5": "66948ef4fd21c514f54eb54118af777c",
+  "md5Team": "66948ef4fd21c514f54eb54118af777c",
+  "sha256": "0768e6b1f5a20aea5f7ac0934aab556e6a70c8b4b69e857c0e9909f8c1dcf880",
+  "sizeAdmin": 113028854,
+  "md5Admin": "78c26edf97999c32c1f5d636daddfc62",
+  "sha256Admin": "6e1d66c7fd3d26092a34c14b869f1959c8eef26f03af43abfaabf19c185eb458",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "New Style #22 — Ember Ink: Timeless Watercolor Storytelling. Warm watercolor scenes with golden ember light, hand-painted texture and soft cinematic depth — for philosophy, history, relationships and travel stories. The character changes with every sentence; each scene is painted fresh from the sentence.",
-    "Ember Ink gets its own pacing: 8–12 second windows, one complete sentence per image — sentences are never cut mid-window. All other styles keep their exact windows (fast styles 3–5s, slow styles 5–8s).",
-    "Includes everything from v1.0.26: Preview matches export, every transition works in preview and export, burned-in auto-captions in white with the active word in yellow, one shared transcript so Groq is called once per audio file, Fast Render OOM fix for 900-image projects, render off the UI thread, Ink era-aware prompts, styles hardening (now 22), and the Custom Styles modal fix."
+    "Style #23 Marcus Aurelius Stoicism (Dark Cinematic Roman Marble, 5-8s pacing, Cross Dissolve + slow zoom defaults) & Style #24 Ink Stickman Modern & Future (USA YouTube Explainer — warm relatable daylight palette, Context Bridge across split windows, Smart Dress matching each sentence, zero blue cyber overload).",
+    "Style #20 Ink Stickman Ancient / History locked 100% to pre-industrial historical scenes with sentence-wise ancient outfits — zero futuristic/sci-fi leaks.",
+    "1-Click Custom Voice Clone Studio (OpenVoice V2 CPU, zero Hugging Face login/account) with Pitch/Warmth/Clarity/Speed tuning & presets + 100% free Offline Local Whisper fallback for Step 2 & Audio-to-Prompts.",
+    "Step 5 Auto B-Roll Stock Matcher (Pexels / Pixabay), 1-Click YouTube SEO Packager (live YouTube autocomplete search-ratio tags, descriptions, chapters), and AI 1280x720 Thumbnail Maker.",
+    "CapCut Export Fidelity fix (zero overlapping captions, zero Animation Loss warnings, clean cosine-eased Line keyframes), Recent Projects full persistence across restarts, stronger FFmpeg Voice Isolation, Ctrl+Mouse Wheel timeline zoom, and Ember Ink 5-8s pacing."
   ],
-  "note": "v1.0.27 (Round 56): paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.27 and attach APEX-AI-MEDIA-Team-v1.0.27.exe and APEX-AI-MEDIA-Admin-v1.0.27.exe — downloadUrl/downloadUrlAdmin MUST match the real release asset URLs, or Download will fail."
+  "note": "v1.0.28: paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.28 and attach APEX-AI-MEDIA-Team-v1.0.28.exe and APEX-AI-MEDIA-Admin-v1.0.28.exe."
 }
