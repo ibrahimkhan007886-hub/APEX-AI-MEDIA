@@ -1,22 +1,23 @@
 {
-  "version": "1.0.29",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.29/APEX-AI-MEDIA-Team-v1.0.29.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.29/APEX-AI-MEDIA-Admin-v1.0.29.exe",
-  "size": 112925510,
-  "sizeTeam": 112925510,
-  "md5": "de541a0dc0abe25dd59fa9da19fdf144",
-  "md5Team": "de541a0dc0abe25dd59fa9da19fdf144",
-  "sha256": "5d764c59b362ce653fcdee2c62bba0ebe6b190277e1b6079d1b5bf0a4c170623",
-  "sizeAdmin": 113035987,
-  "md5Admin": "412df1e2eb73ed8fcbdb321fc877eba1",
-  "sha256Admin": "5814254e5e941e3dc8098eb4190a582c788c76dbd16179b43fc06d5c0e347d73",
+  "version": "1.0.30",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.30/APEX-AI-MEDIA-Team-v1.0.30.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.30/APEX-AI-MEDIA-Admin-v1.0.30.exe",
+  "size": 115910261,
+  "sizeTeam": 115910261,
+  "md5": "843d3735e7bbc7105d721beb91d44cf9",
+  "md5Team": "843d3735e7bbc7105d721beb91d44cf9",
+  "sha256": "824a22725e98d5cf1b758368e3ee8a769e9e3f863b3ffa5efec6081eac85eee8",
+  "sizeAdmin": 116019134,
+  "md5Admin": "79bd4bf41814010a6f559e6344ffb32b",
+  "sha256Admin": "8be6c9cadc1b915f9a48b5cf47c9c02a51166725726e80651a9db8a311b2d0bb",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Style #24 Ink Stickman Future 2050 & Space/Earth Explainer: warm multi-color USA YouTube storytelling palette (zero blue wash), consistent everyday outfit locked per audio/script while changing naturally across different scripts and sentence roles, plus dedicated Mars, Moon/Space, Earth, Dream-Fire & Closing Today routing.",
-    "Hero Reference Image boxes shown across all 3 workflows (Audio-to-Prompts, Step 3, and Step 5) with Style #20 Ink Stickman Ancient/History 100% Muse original behaviour preserved.",
-    "Custom Styles & Images Delete controls: per-card Remove button + Remove All Custom + per-image clear (strictly for custom styles only; built-in #1-#24 styles protected).",
-    "Recent & Saved Projects Delete / Clear All controls with permanent disk & restart persistence.",
-    "Zoom Out & Slow Zoom Out transition bug fixed cleanly across Live Preview, Fast Render, and CapCut Draft Export (zero jump, zero black borders)."
+    "3 Pillars Sub-Templates & Real Image Previews: YouTube Creator Channel Presets (OverSimplified, HistoryMatters, Wellspire, Casually Explained, Vox, James Jani, 2050 5 presets, Whiteboard 5 presets) with real style thumbnail previews and 20-30% character variation.",
+    "Universal Semantic Scene & Unfixed Characters Engine: 100% sentence-wise visual DNA across all 28 styles; Style #27 Medical Codex mirrors Whiteboard single-diagram + bold headline + red wax-pencil circle + 3-4 labels.",
+    "Style #28 Magnates / Vox 2.5D Collage added with inline Base64 thumbnails across #25-#28.",
+    "All-in-One VidIQ YouTube SEO Suite: 1-Click pack with 5 High-CTR Titles (VidIQ scores), 5 Viral Hooks, 5 Thumbnail Hooks, Clean Auto-Clickable Chapters + Research Sources + Fair Use Disclaimer, 20 High-Ranking Keywords, 450-490 char Tags, and 20 Hashtags.",
+    "APEX STUDIO PRO 4th Box: Upload Timecode TXT + Images ZIP (+ Audio) to auto-align and open Studio / Make Video without re-transcribing.",
+    "Custom Styles Super-Controls (Editable Negative Prompt, Shot Diversity, 3 Brand Hex Colors) & Circular Profile Picture Crop & Zoom."
   ],
-  "note": "v1.0.29: paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.29 and attach APEX-AI-MEDIA-Team-v1.0.29.exe and APEX-AI-MEDIA-Admin-v1.0.29.exe."
+  "note": "v1.0.30: paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.30 and attach APEX-AI-MEDIA-Team-v1.0.30.exe and APEX-AI-MEDIA-Admin-v1.0.30.exe."
 }
