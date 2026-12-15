@@ -1,23 +1,25 @@
 {
-  "version": "1.0.30",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.30/APEX-AI-MEDIA-Team-v1.0.30.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.30/APEX-AI-MEDIA-Admin-v1.0.30.exe",
-  "size": 115910261,
-  "sizeTeam": 115910261,
-  "md5": "843d3735e7bbc7105d721beb91d44cf9",
-  "md5Team": "843d3735e7bbc7105d721beb91d44cf9",
-  "sha256": "824a22725e98d5cf1b758368e3ee8a769e9e3f863b3ffa5efec6081eac85eee8",
-  "sizeAdmin": 116019134,
-  "md5Admin": "79bd4bf41814010a6f559e6344ffb32b",
-  "sha256Admin": "8be6c9cadc1b915f9a48b5cf47c9c02a51166725726e80651a9db8a311b2d0bb",
+  "version": "1.0.33",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.33/APEX-AI-MEDIA-Team-v1.0.33.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.33/APEX-AI-MEDIA-Admin-v1.0.33.exe",
+  "size": 124212569,
+  "sizeTeam": 124212569,
+  "md5": "dba3560d463b0ecb93d35a9bed67c1c8",
+  "md5Team": "dba3560d463b0ecb93d35a9bed67c1c8",
+  "sha256": "82fe3ba8e588bd029d169b087db2a13340c70ee25a1742c80461e8dd01a76662",
+  "sizeAdmin": 124324620,
+  "md5Admin": "b5ef80771253efdf9e916023b19c657d",
+  "sha256Admin": "dee97a852c33fda05fdd5c34077c35193642fa69c725c73c17ff110670a1c6f8",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "3 Pillars Sub-Templates & Real Image Previews: YouTube Creator Channel Presets (OverSimplified, HistoryMatters, Wellspire, Casually Explained, Vox, James Jani, 2050 5 presets, Whiteboard 5 presets) with real style thumbnail previews and 20-30% character variation.",
-    "Universal Semantic Scene & Unfixed Characters Engine: 100% sentence-wise visual DNA across all 28 styles; Style #27 Medical Codex mirrors Whiteboard single-diagram + bold headline + red wax-pencil circle + 3-4 labels.",
-    "Style #28 Magnates / Vox 2.5D Collage added with inline Base64 thumbnails across #25-#28.",
-    "All-in-One VidIQ YouTube SEO Suite: 1-Click pack with 5 High-CTR Titles (VidIQ scores), 5 Viral Hooks, 5 Thumbnail Hooks, Clean Auto-Clickable Chapters + Research Sources + Fair Use Disclaimer, 20 High-Ranking Keywords, 450-490 char Tags, and 20 Hashtags.",
-    "APEX STUDIO PRO 4th Box: Upload Timecode TXT + Images ZIP (+ Audio) to auto-align and open Studio / Make Video without re-transcribing.",
-    "Custom Styles Super-Controls (Editable Negative Prompt, Shot Diversity, 3 Brand Hex Colors) & Circular Profile Picture Crop & Zoom."
+    "Every sub-template card shows its own image in all styles, clean preset names, dress-fix on selection.",
+    "Ink Stickman, Cinematic History and Medieval Stickman now have 10 sub-templates each.",
+    "Medical Codex rebuilt as an old medical book page with 5 sub-templates.",
+    "Ink Future 2050 presets match the Regular world: Neon Night, Golden Morning, Rainy Street.",
+    "Headlines use the most important words from the sentence; sentence-exact visual engine with anti-repetition.",
+    "Fixed sub-template selection not changing character/style in generated images.",
+    "New SIMPLE TEXTURE style: flat 2D cartoon, 5-8 second windows, automatic noor guard.",
+    "SEO Suite final pack, Groq timeout/rotation fixes, Ember Ink back to 8-12 seconds."
   ],
-  "note": "v1.0.30: paste this file as update.json in the root of the APEX-AI-MEDIA repo (main branch). Create GitHub release tagged v1.0.30 and attach APEX-AI-MEDIA-Team-v1.0.30.exe and APEX-AI-MEDIA-Admin-v1.0.30.exe."
+  "note": "v1.0.33 released 2026-12-15. Assets: APEX-AI-MEDIA-Team-v1.0.33.exe and APEX-AI-MEDIA-Admin-v1.0.33.exe."
 }
