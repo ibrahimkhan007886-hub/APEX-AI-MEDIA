@@ -1,26 +1,21 @@
 {
-  "version": "1.0.34",
-  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.34/APEX-AI-MEDIA-Team-v1.0.34.exe",
-  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.34/APEX-AI-MEDIA-Admin-v1.0.34.exe",
-  "size": 124870800,
-  "sizeTeam": 124870800,
-  "md5": "23c7b0c5e09dac13e406ba30f7109f60",
-  "md5Team": "23c7b0c5e09dac13e406ba30f7109f60",
-  "sha256": "5648889379f194c56974ceed369c1b62739a732df80960b8312061708413d968",
-  "sha256Team": "5648889379f194c56974ceed369c1b62739a732df80960b8312061708413d968",
-  "sizeAdmin": 124976662,
-  "md5Admin": "d2bdf8da693246a0ce6c0a90ba764d29",
-  "sha256Admin": "5ac17991de73bbcb0b3ee132b65407a36d51182a0218a680171de4fb5c54b6e1",
+  "version": "1.0.35",
+  "downloadUrl": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.35/APEX-AI-MEDIA-Team-v1.0.35.exe",
+  "downloadUrlAdmin": "https://github.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/releases/download/v1.0.35/APEX-AI-MEDIA-Admin-v1.0.35.exe",
+  "size": 124881371,
+  "sizeTeam": 124881371,
+  "md5": "6b712cbfbf5ddebebd239bb785a76cf1",
+  "md5Team": "6b712cbfbf5ddebebd239bb785a76cf1",
+  "sha256": "233a043ed180e897c2780d49d4ac2b673d604de7673bee1ea9d713d08c449c2f",
+  "sizeAdmin": 124976479,
+  "md5Admin": "f86cdb3520ad09d80179a643dc144c11",
+  "sha256Admin": "c30d6b04d636390de891b6a5a9374ff36a3310fdcaa2aea797dc92a4be1645b8",
   "updateUrl": "https://raw.githubusercontent.com/ibrahimkhan007886-hub/APEX-AI-MEDIA/main/update.json",
   "changes": [
-    "Admin se member ID banana (instant login), pending screen sach batata hai.",
-    "Medieval Stickman ke 8 naye pattern (kul 18 option), 1 ghante ki audio transcribe fix.",
-    "Naya smooth interface: search, category, saaf naam, style number hata diye (28 style). Style 29 remove.",
-    "Thumbnail Maker: title se 4 hook text, 4 option, Reference Thumbnail, image fail fix.",
-    "Project auto-save, Character Lock (manual).",
-    "Whiteboard Bright Marker Lecture (kul 2), Blackboard Dark Chalkboard (kul 6), Psychology sirf 3 (Regular, Cream, White Colorful), kul 139 sub-template.",
-    "Prompt accuracy lock + sudhaar.",
-    "Transcribe complete par beep awaaz (Settings on/off)."
-  ],
-  "note": "v1.0.34 release. Unsigned exe: SmartScreen More info -> Run anyway may appear."
+    "Bulk Images: naye project par purana history nahi aata, jitne prompts utne timecode/image slots.",
+    "APEX Bulk Image Generator (Gemini) card + niche wala box aur Hassnain card browser me khulte hain.",
+    "Medical Codex sentence-wise: anatomy diagram sirf bimari/body ke andar ki baat par, story sentence par waisa hi scene.",
+    "Downloader smooth: MP3/1080p/4K auto-retry + resume, progress speed/ETA, wajah Hindi/English me.",
+    "Dubbed video English audio track option, track na ho to saaf message."
+  ]
 }
